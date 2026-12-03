@@ -1,0 +1,7 @@
+work/
+gen/
+build/
+third_party/
+*.o
+__pycache__/
+*.pyc

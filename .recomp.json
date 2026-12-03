@@ -1,0 +1,30 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Rock Band Unplugged",
+  "system": "PlayStation Portable",
+  "type": "recomp",
+  "original": {
+    "revision": "USA, ULUS10418, version 1.00",
+    "sha256": "6f6bcc2d50cafc0d13f193f083e5ce4f55c6c61431990f8ac8dae40d8a9eff62"
+  },
+  "project": "Rock Band Unplugged: Recompiled",
+  "status": "parked",
+  "started": "2026-11-06",
+  "targets": [
+    "Linux"
+  ],
+  "toolchain": "AntStation",
+  "approach": "Static recompilation of the PSP program to C with the AntStation Toolkit's PSP layer, on its PSP system stand-in and a native Vulkan renderer for the PSP's graphics chip; the translation is made on the player's computer from their own disc image, with the program decrypted by their own PPSSPP",
+  "maintainers": [
+    {
+      "name": "AntAir267",
+      "link": "https://github.com/AntAir267"
+    }
+  ],
+  "help": [
+    "Finding and fixing the lag",
+    "Playing it and reporting bugs",
+    "Career and tour modes"
+  ],
+  "notes": "Parked, unfinished starter work, not maintained right now. Super laggy when played and needs a lot more testing: not ready to play. Scripted runs boot it, play the tutorial and play Quickplay songs start to finish with all instrument tracks. Audio/video lag, Xbox prompts and a colour-matched button layout are in a PC SETTINGS row of the game's Options menu."
+}

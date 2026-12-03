@@ -1,0 +1,1 @@
+# Function starts only reached through computed pointers, found at run time. One hex address a line.
